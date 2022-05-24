@@ -125,11 +125,3 @@ Estas opciones pueden ayudarte a filtrar commits de acuerdo a las siguientes esp
 >git log --pretty="%h - %s" --author=Rodrigo --since="2022-05-18" --before="2022-05-22"
 
 ![image](https://user-images.githubusercontent.com/99101837/170148584-30a891ec-b47e-4de3-aa89-82c13a7d3bd1.png)
-
-
-Added commit's filterss
-
-
-
-
-
