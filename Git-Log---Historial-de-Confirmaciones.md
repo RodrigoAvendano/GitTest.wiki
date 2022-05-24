@@ -100,5 +100,36 @@ Modifica el formato de salida, cuenta con varios estilos disponibles.
 
 ![image](https://user-images.githubusercontent.com/99101837/169921820-df106e8b-bdcd-4fce-a514-a9cc7073833c.png)
 
+## Limitar Salida del Historial - Filtrar Commits
+
+Estas opciones pueden ayudarte a filtrar commits de acuerdo a las siguientes especificaciones:
+
+| **Opción** | **Descripción** |
+|:---:|:---:|
+| **--since, --after** | Muestra aquellas confirmaciones hechas después de las fechas especificadas |
+| **--until, --before** | Muestra aquellas confirmaciones hechas antes de las fechas especificadas |
+| **--author** | Muestra aquellas confirmaciones hechas por el autor especificado |
+| **--commiter** | Muestra aquellas confirmaciones hechas por el confirmador especificado |
+| **-S** | Muestra aquellas confirmaciones que añaden o eliminen código que corresponda con la cadena especificada |
+
+**Ejemplos**
+
+>git log --since=6.days
+
+![image](https://user-images.githubusercontent.com/99101837/170145893-9c1f871d-1f1d-4d53-ad51-07276d042cea.png)
+
+>git log -S19th : Esto coincide con el contendio del archivo myname.txt
+
+![image](https://user-images.githubusercontent.com/99101837/170146134-4b263e55-fc93-407c-893e-0098228d87c2.png)
+
+>git log --pretty="%h - %s" --author=Rodrigo --since="2022-05-18" --before="2022-05-22"
+
+![image](https://user-images.githubusercontent.com/99101837/170148584-30a891ec-b47e-4de3-aa89-82c13a7d3bd1.png)
+
+
+Added commit's filterss
+
+
+
 
 
